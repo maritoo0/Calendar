@@ -10,14 +10,16 @@ import javax.swing.JButton;
 import java.awt.GridLayout;
 import javax.swing.JOptionPane;
 import java.awt.event.ActionListener;
-
+// hola
 public class vistaMes extends JFrame {
 
     private static final long serialVersionUID = 1L;
     private JPanel contentPane;
     private JButton btnNewButton;
     private JPanel panel;
-
+// hola
+    
+    
     // ▶ Variable interna donde guardaremos el texto introducido
     private String notaInterna;
 
